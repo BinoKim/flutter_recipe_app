@@ -40,8 +40,5 @@ class RecipeListItem extends StatelessWidget {
         ],
       ),
     ); 
-    
-    
   }
-
 }
